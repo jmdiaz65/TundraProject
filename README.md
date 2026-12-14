@@ -10,3 +10,6 @@ For GitHub Pages, upload the four files at repository root, select Settings > Pa
 
 ## V1.1
 Added a research-backed DIY cooling and Flex Fuel cold-start diagnostic module, scanner comparison, Toyota bulletin links, and a local measurement worksheet. No actual vehicle communication or private case data is embedded. External links need connectivity.
+
+## V2.0 — reference-based 5.7L engine bay
+Reconstructed engine bay using the 2018 owner manual, 2018 exploded catalogs, stock engine bay photos and earlier 3UR location illustrations. Added 302 selectable schematic elements, assembly scopes, appearance cover/intake peeling, overflow/valley locate controls, shaded mesh rendering, and original drawing links. Geometry, count and routes are illustrative; not factory CAD. 4.6L selection is case metadata only. Diagnostics and local data retained.
