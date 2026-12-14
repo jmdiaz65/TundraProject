@@ -13,3 +13,6 @@ Added a research-backed DIY cooling and Flex Fuel cold-start diagnostic module, 
 
 ## V2.0 — reference-based 5.7L engine bay
 Reconstructed engine bay using the 2018 owner manual, 2018 exploded catalogs, stock engine bay photos and earlier 3UR location illustrations. Added 302 selectable schematic elements, assembly scopes, appearance cover/intake peeling, overflow/valley locate controls, shaded mesh rendering, and original drawing links. Geometry, count and routes are illustrative; not factory CAD. 4.6L selection is case metadata only. Diagnostics and local data retained.
+
+## V2.1 — Creader Elite 3.0 diagnostic workbench
+23 guided steps for initial scanner setup, overheating and rough cold start; self-recorded engine-running gate; cold cooling pressure/cap and ECT/IAT worksheet; historical 2018 3UR-FBE calibration checker and TSB screening; reset preparation and active-test precautions; before/after journal, 20 relevant DTCs, component locate links and private local records with JSON backup/restore. No vehicle commands, automatic diagnosis or verified exact scanner menu claims. Earlier case and 3D features retained. Primary references: Toyota T-SB-0166-19 Rev1, 2018 owner's manual and Creader Elite V3 family manual.
