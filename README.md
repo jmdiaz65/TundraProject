@@ -7,3 +7,6 @@
 Open `index.html` directly for offline use. No dependencies. Case notes are stored locally if permitted by the browser; export JSON for backup. CSV logs are processed locally. External documentation requires internet.
 
 For GitHub Pages, upload the four files at repository root, select Settings > Pages > Deploy from a branch > main > /(root). The service worker caches the HTML after the first online visit. Browser storage may be cleared; the standalone HTML is the reliable offline copy. No personal notes are embedded in the code. For updates change the service worker cache version.
+
+## V1.1
+Added a research-backed DIY cooling and Flex Fuel cold-start diagnostic module, scanner comparison, Toyota bulletin links, and a local measurement worksheet. No actual vehicle communication or private case data is embedded. External links need connectivity.
