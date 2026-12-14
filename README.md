@@ -1,2 +1,9 @@
 # TundraProject
 2018 Toyota Tundra Mechanical Explorer and Diagnostic Workbench
+
+# Tundra Workshop V1
+2018 Toyota Tundra cooling-system diagnostic starter. Both 4.6L and 5.7L engine selections are available for recording configuration; the shared mechanical illustration is schematic, not engine-specific CAD. No factory specifications or part numbers are implied. Do not use as a service manual.
+
+Open `index.html` directly for offline use. No dependencies. Case notes are stored locally if permitted by the browser; export JSON for backup. CSV logs are processed locally. External documentation requires internet.
+
+For GitHub Pages, upload the four files at repository root, select Settings > Pages > Deploy from a branch > main > /(root). The service worker caches the HTML after the first online visit. Browser storage may be cleared; the standalone HTML is the reliable offline copy. No personal notes are embedded in the code. For updates change the service worker cache version.
