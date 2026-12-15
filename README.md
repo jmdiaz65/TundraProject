@@ -38,3 +38,6 @@ Persistent import shortcut, top-of-profile file chooser, iPad Files compatibilit
 
 ## V3.0
 Added vehicle selection, Mercedes-specific private profile, diagnostic checklist, maintenance tracker and factory references. Toyota pages and storage keys retained; Mercedes records use a separate key. Existing hosting URL unchanged. No Mercedes 3D model or verified VIN-specific schedule yet.
+
+## V3.1 — Mercedes ASSYST PLUS service center
+Separate A/B checklists, reminder entry, nine reset steps, additional maintenance review, fault warning guidance and local service history/export. Factory A/B list and X156 independent reset guide linked. Existing data preserved. Exact VIN-specific additional service intervals remain unverified.
