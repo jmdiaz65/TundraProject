@@ -22,3 +22,6 @@ Eight cold-engine steps, shopping checklist, pressure and cap calculations, save
 
 ## V2.3 — transmission, air sensor and maintenance
 Added 8 driveline/transmission steps, 7 code-dependent air/emissions steps, 25 service/inspection items with local history and mileage/time oil/coolant calculators, 9 evidence-labeled known-issue entries, and JSON export. FFV guide verified (2018 printed pp.36,53,55), normal oil 5k/6mo; frequent E85 2.5k/3mo. No confirmed historical air DTC, no proven transmission cause, no vehicle commands. Cooling safety constraints and prior local storage retained.
+
+## V2.4 — iPad-friendly UI refresh
+Replaced the top button row with a single native, grouped page dropdown (all 13 modules). Added responsive page headings, refined surfaces and typography, daylight/dark preference, compact vehicle settings, numbered garage instructions and persistent bottom controls. Internal component links synchronize the selected page; all prior record keys preserved. JavaScript syntax and simulated navigation tests passed. Physical iPad and hosted Pages still require verification.
