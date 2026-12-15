@@ -1,3 +1,7 @@
+# My Auto Workshop
+
+Multi-vehicle workshop: Toyota Tundra and Mercedes GLA 250 4MATIC.
+
 # TundraProject
 2018 Toyota Tundra Mechanical Explorer and Diagnostic Workbench
 
@@ -31,3 +35,6 @@ Added local VIN check-digit validation and generic 2018 SR5 CrewMax FFV pattern 
 
 ## V2.6 — simplified profile import
 Persistent import shortcut, top-of-profile file chooser, iPad Files compatibility fallback, paste JSON, inline preview/save/cancel and visible errors. Existing V2.5 backup schema and local storage retained; no VIN in source.
+
+## V3.0
+Added vehicle selection, Mercedes-specific private profile, diagnostic checklist, maintenance tracker and factory references. Toyota pages and storage keys retained; Mercedes records use a separate key. Existing hosting URL unchanged. No Mercedes 3D model or verified VIN-specific schedule yet.

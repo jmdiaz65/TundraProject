@@ -1,6 +1,6 @@
 {
-  "name": "Tundra Workshop",
-  "short_name": "Tundra",
+  "name": "My Auto Workshop",
+  "short_name": "Auto Workshop",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
