@@ -25,3 +25,6 @@ Added 8 driveline/transmission steps, 7 code-dependent air/emissions steps, 25 s
 
 ## V2.4 — iPad-friendly UI refresh
 Replaced the top button row with a single native, grouped page dropdown (all 13 modules). Added responsive page headings, refined surfaces and typography, daylight/dark preference, compact vehicle settings, numbered garage instructions and persistent bottom controls. Internal component links synchronize the selected page; all prior record keys preserved. JavaScript syntax and simulated navigation tests passed. Physical iPad and hosted Pages still require verification.
+
+## V2.5 — private vehicle profile
+Added local VIN check-digit validation and generic 2018 SR5 CrewMax FFV pattern recognition, editable equipment fields, explicit external lookup links, recall history, verified OEM parts/spec register, odometer transfer, masked VIN display, optional VIN-inclusive JSON export/import and profile-only clearing. No personal VIN embedded in public source; no automatic lookup. Prior records retained.
