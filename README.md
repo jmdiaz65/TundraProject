@@ -19,3 +19,6 @@ Reconstructed engine bay using the 2018 owner manual, 2018 exploded catalogs, st
 
 ## V2.2 — iPad garage mode
 Eight cold-engine steps, shopping checklist, pressure and cap calculations, saved position and notes, JSON export, 3D locate/return, large touch controls, sticky navigation and responsive layout. Manifest and offline cache updated. No scanner or engine operation required. Existing modules and local data keys retained. Real iPad and hosted offline behavior not yet tested.
+
+## V2.3 — transmission, air sensor and maintenance
+Added 8 driveline/transmission steps, 7 code-dependent air/emissions steps, 25 service/inspection items with local history and mileage/time oil/coolant calculators, 9 evidence-labeled known-issue entries, and JSON export. FFV guide verified (2018 printed pp.36,53,55), normal oil 5k/6mo; frequent E85 2.5k/3mo. No confirmed historical air DTC, no proven transmission cause, no vehicle commands. Cooling safety constraints and prior local storage retained.
