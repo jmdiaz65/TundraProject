@@ -28,3 +28,6 @@ Replaced the top button row with a single native, grouped page dropdown (all 13 
 
 ## V2.5 — private vehicle profile
 Added local VIN check-digit validation and generic 2018 SR5 CrewMax FFV pattern recognition, editable equipment fields, explicit external lookup links, recall history, verified OEM parts/spec register, odometer transfer, masked VIN display, optional VIN-inclusive JSON export/import and profile-only clearing. No personal VIN embedded in public source; no automatic lookup. Prior records retained.
+
+## V2.6 — simplified profile import
+Persistent import shortcut, top-of-profile file chooser, iPad Files compatibility fallback, paste JSON, inline preview/save/cancel and visible errors. Existing V2.5 backup schema and local storage retained; no VIN in source.
