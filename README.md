@@ -41,3 +41,6 @@ Added vehicle selection, Mercedes-specific private profile, diagnostic checklist
 
 ## V3.1 — Mercedes ASSYST PLUS service center
 Separate A/B checklists, reminder entry, nine reset steps, additional maintenance review, fault warning guidance and local service history/export. Factory A/B list and X156 independent reset guide linked. Existing data preserved. Exact VIN-specific additional service intervals remain unverified.
+
+## V3.2 — dedicated service reset guides
+Toyota 2018 cluster Maintenance Reset and Mercedes X156 ASSYST PLUS procedures, separate local reset notes, maintenance links, scanner alternatives with coverage caveats. Previous service histories retained.
