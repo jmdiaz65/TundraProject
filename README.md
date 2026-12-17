@@ -44,3 +44,6 @@ Separate A/B checklists, reminder entry, nine reset steps, additional maintenanc
 
 ## V3.2 — dedicated service reset guides
 Toyota 2018 cluster Maintenance Reset and Mercedes X156 ASSYST PLUS procedures, separate local reset notes, maintenance links, scanner alternatives with coverage caveats. Previous service histories retained.
+
+## V3.3 — Nissan Altima
+Third vehicle, five independent modules, seven diagnostic categories, ten maintenance categories, dashboard reminder reset guidance, private Nissan backups, official manual links. Exact configuration remains unknown; previous storage keys retained.
