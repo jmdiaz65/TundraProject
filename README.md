@@ -47,3 +47,6 @@ Toyota 2018 cluster Maintenance Reset and Mercedes X156 ASSYST PLUS procedures, 
 
 ## V3.3 — Nissan Altima
 Third vehicle, five independent modules, seven diagnostic categories, ten maintenance categories, dashboard reminder reset guidance, private Nissan backups, official manual links. Exact configuration remains unknown; previous storage keys retained.
+
+## V3.4 — Highlander
+Fourth vehicle, six modules, eight-step coolant replacement planning checklist, private records and backup. Powertrain and exact procedure/capacity pending verification. Existing keys retained.
