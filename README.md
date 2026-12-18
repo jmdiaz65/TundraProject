@@ -50,3 +50,6 @@ Third vehicle, five independent modules, seven diagnostic categories, ten mainte
 
 ## V3.4 — Highlander
 Fourth vehicle, six modules, eight-step coolant replacement planning checklist, private records and backup. Powertrain and exact procedure/capacity pending verification. Existing keys retained.
+
+## V3.5 — Highlander visual coolant handbook
+Added eight sequential steps, 12-part rotatable/explodable schematic, tool and torque board, linked Toyota source drawings, local progress and notes. Source comparison is same-generation Australian manual and US FWD service listing; exact US AWD VIN applicability, fastener hex sizes and cover torque unverified. Schematic is not CAD; external drawings require connection. Previous storage keys retained.
